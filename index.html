@@ -1,12 +1,2 @@
 <!doctype html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Studio app</title>
-    </head>
-    <body>
-        <div id="app"></div>
-        <script type="module" src="/src/main.js"></script>
-    </body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Digital clock</title><script type="module" src="/src/main.js"></script></head><body><main id="widget" aria-label="Digital clock"><div class="panel" data-state="loading">--:--:--</div><div class="panel" data-state="data"><time id="clock" role="timer" aria-live="off"></time></div><div class="panel" data-state="error">Unable to read the time.</div><div class="panel" data-state="empty">Check your device clock.<button type="button">Try again</button></div></main></body></html>
